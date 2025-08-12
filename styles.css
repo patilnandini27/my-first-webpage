@@ -1,0 +1,116 @@
+:root {
+  --primary-color: #023E8A;
+  --secondary-color: #001F54;
+  --accent-color: #FEFCFB;
+  --background-color: #0A1128;
+  --text-color: #1282A2;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  
+}
+
+h1 {
+    color: #66bfbf;
+    font-size: 5.625rem;
+    margin: 50px auto 0 auto;
+    font-family: "Sacramento", cursive;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+.lead{
+    font-family: 'Patrick Hand';
+    font-size: x-large;
+    color: #66bfbf;
+    text-align: center;
+}
+.img-fluid{
+    height: 750px;
+    margin-top: -200px;
+    align-items: center;
+}
+
+ #intro{
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Patrick Hand';
+    font-size: x-large;
+    width: fit-content;
+    margin: 0 auto;
+    
+}
+ h4{
+    font-family:'Patrick Hand';
+    font-size: x-large;
+    color: #66bfbf;
+    text-align: center;
+}
+.profile {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.profile img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+
+h2{
+    font-family: 'Patrick Hand';
+    font-size: xx-large;
+    color: #66bfbf;
+    text-align: center;
+}
+.profile p {
+  margin-bottom: 6px;
+  line-height: 1.4; /* Optional: adjusts line spacing inside each paragraph */
+}
+.workDora {
+  position: relative;
+}
+.workDora img {
+  position: absolute;
+  bottom: 0;
+  right: 10;
+  height: 350px; /* adjust size as needed */
+}
+
+
+.pair{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.typing, .Roast, .coding {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 300px;
+  margin-bottom: 3rem;
+}
+
+.typing img,.Roast img {
+  width: 200px;
+  height: auto;
+}
+
+#skills h2 {
+  margin-top: 3rem;
+  margin-bottom: 4rem; /* or increase to 3rem, 4rem if needed */
+}
+
+.coding {
+  margin-bottom: 5rem; /* adds space between first and second skill sections */
+}
